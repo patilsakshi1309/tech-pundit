@@ -1,0 +1,17 @@
+/* .experts-page {
+  padding: 40px;
+}
+
+.experts-title {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 24px;
+  color: #111827;
+} */
+
+/* Grid layout instead of flex */
+/* .experts-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+} */
